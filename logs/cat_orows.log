@@ -1,0 +1,3 @@
+fold 0 auc 0.83661 iters 2029
+fold 1 auc 0.83676 iters 1475
+fold 2 auc 0.83555 iters 1818

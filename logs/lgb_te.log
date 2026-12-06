@@ -1,0 +1,6 @@
+fold 0 auc 0.83569 iters 1523
+fold 1 auc 0.83617 iters 1067
+fold 2 auc 0.83504 iters 1408
+fold 3 auc 0.83634 iters 969
+fold 4 auc 0.83564 iters 1221
+lgb_te CV AUC 0.835767

@@ -1,0 +1,6 @@
+fold 0 auc 0.83613 iters 1453
+fold 1 auc 0.83638 iters 1172
+fold 2 auc 0.83502 iters 1211
+fold 3 auc 0.83665 iters 1354
+fold 4 auc 0.83577 iters 1340
+xgb CV AUC 0.835986 119s

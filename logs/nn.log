@@ -1,0 +1,11 @@
+  ep 0 val auc 0.82344
+  ep 1 val auc 0.82889
+  ep 2 val auc 0.83087
+  ep 3 val auc 0.83178
+  ep 4 val auc 0.83207
+fold 0 auc 0.83207
+fold 1 auc 0.83292
+fold 2 auc 0.83088
+fold 3 auc 0.83257
+fold 4 auc 0.83171
+nn CV AUC 0.831999 79s

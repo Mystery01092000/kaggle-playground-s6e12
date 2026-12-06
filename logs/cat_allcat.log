@@ -1,0 +1,11 @@
+Default metric period is 5 because AUC is/are not implemented for GPU
+fold 0 auc 0.83652 iters 1232
+Default metric period is 5 because AUC is/are not implemented for GPU
+fold 1 auc 0.83655 iters 1082
+Default metric period is 5 because AUC is/are not implemented for GPU
+fold 2 auc 0.83542 iters 1329
+Default metric period is 5 because AUC is/are not implemented for GPU
+fold 3 auc 0.83718 iters 1572
+Default metric period is 5 because AUC is/are not implemented for GPU
+fold 4 auc 0.83611 iters 1285
+cat_allcat CV AUC 0.836351

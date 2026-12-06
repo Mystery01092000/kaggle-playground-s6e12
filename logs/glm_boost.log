@@ -1,0 +1,6 @@
+fold 0 glm 0.83339 glm+trees 0.83629 iters 4807
+fold 1 glm 0.83410 glm+trees 0.83675 iters 4463
+fold 2 glm 0.83255 glm+trees 0.83527 iters 3698
+fold 3 glm 0.83411 glm+trees 0.83683 iters 4467
+fold 4 glm 0.83328 glm+trees 0.83597 iters 4463
+GLM CV AUC 0.833486 | GLM+trees CV AUC 0.836219 886s
